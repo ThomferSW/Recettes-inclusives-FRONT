@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href=""><img src="images/home.svg" alt="" height="25px" width="25px"><p>Accueil</p></a></li>
+            <li><a href=""><img src="images/restrictions.svg" alt="" height="25px" width="25px"><p>Restrictions</p></a></li>
+            <li><a href=""><img src="images/sport.svg" alt="" height="25px" width="25px"><p>Sport</p></a></li>
+            <li><a href=""><img src="images/user.svg" alt="" height="25px" width="25px"><p>Mon compte</p></a></li>  
+        </ul>
+    </nav>
+
+    <main>
+        <a href="" class="bouton-retour"><img src="images/retour.svg" alt="" width="40px" height="40px"></a>
+        <h1>Crée un compte</h1>
+        <form action="">
+            <label for="nom">Nom</label>
+            <input class="champ" type="text" id="nom" name="nom" required>
+            <label for="prenom">Prénom</label>
+            <input class="champ" type="text" id="prenom" name="prenom" required>
+            <label for="nom-utilisateur">Nom d'utilisateur</label>
+            <input class="champ" type="text" id="nom-utilisateur" name="nom-utilisateur" required>
+            <label for="mail">Adresse e-mail</label>
+            <input class="champ" type="text" id="mail" name="mail" placeholder="Exemple: mail@gmail.com" required>
+            <label for="mdp">Mot de passe</label>
+            <input class="champ" type="password" id="mdp" name="mdp" required>
+            <label for="c-mdp">Confirmé mot de passe</label>
+            <input class="champ" type="password" id="c-mdp" name="c-mdp" required>
+            <div class="bouton-validation-inscription">
+                <input type="submit" value="Crée un compte"/>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
