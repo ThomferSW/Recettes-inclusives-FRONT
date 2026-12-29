@@ -217,7 +217,7 @@ input {
     margin: 24px 0 17px;
 }
 
-.navigation-bas {
+.navigation-principale {
     position: fixed;
     z-index: 3;
     bottom: 0;
@@ -232,7 +232,7 @@ input {
     background: var(--creme);
 }
 
-.navigation-bas a {
+.navigation-principale a {
     display: flex;
     flex: 1;
     flex-direction: column;
@@ -245,16 +245,16 @@ input {
     text-decoration: none;
 }
 
-.navigation-bas img {
+.navigation-principale img {
     width: 17px;
     height: 17px;
 }
 
-.navigation-bas .navigation-selectionnee {
+.navigation-principale .navigation-selectionnee {
     position: relative;
 }
 
-.navigation-bas .navigation-selectionnee::before {
+.navigation-principale .navigation-selectionnee::before {
     position: absolute;
     top: -2px;
     left: 50%;
@@ -266,13 +266,13 @@ input {
     content: "";
 }
 
-.navigation-bas .navigation-selectionnee img {
+.navigation-principale .navigation-selectionnee img {
     position: relative;
     z-index: 1;
     filter: brightness(0) invert(1);
 }
 
-.navigation-bas .navigation-selectionnee span {
+.navigation-principale .navigation-selectionnee span {
     color: var(--corail);
 }
 
@@ -608,5 +608,136 @@ input {
 
     .contenu-informations .formulaire {
         gap: 10px;
+    }
+}
+
+@media (min-width: 768px) {
+    .ecran {
+        width: 100%;
+        padding-top: 72px;
+    }
+
+    .contenu {
+        width: 100%;
+        max-width: 1120px;
+        min-height: calc(100vh - 72px);
+        margin-inline: auto;
+        padding: 44px 48px 80px;
+    }
+
+    .contenu h1 {
+        margin-top: 18px;
+        font-size: 30px;
+    }
+
+    .navigation-principale {
+        top: 0;
+        bottom: auto;
+        left: 0;
+        justify-content: center;
+        gap: clamp(12px, 3vw, 42px);
+        width: 100%;
+        height: 72px;
+        padding: 0 32px;
+        transform: none;
+        border-bottom: 1px solid #eee8df;
+        background: #fff;
+        box-shadow: 0 2px 8px rgb(0 0 0 / 4%);
+    }
+
+    .navigation-principale a {
+        flex: 0 0 auto;
+        flex-direction: row;
+        gap: 9px;
+        min-height: 42px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        font-size: 14px;
+    }
+
+    .navigation-principale img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .navigation-principale .navigation-selectionnee {
+        background: var(--creme);
+    }
+
+    .navigation-principale .navigation-selectionnee::before {
+        display: none;
+    }
+
+    .navigation-principale .navigation-selectionnee img {
+        filter: none;
+    }
+
+    .navigation-principale .navigation-selectionnee span {
+        color: var(--corail);
+        font-weight: 700;
+    }
+
+    .actions-ancrees {
+        position: static;
+        width: auto;
+        margin-top: 24px;
+        transform: none;
+    }
+
+    .contenu-connexion {
+        max-width: 600px;
+        padding-top: 56px;
+    }
+
+    .contenu-connexion h1 {
+        margin-top: 18px;
+        margin-bottom: 32px;
+    }
+
+    .contenu-inscription,
+    .contenu-informations,
+    .contenu-liste,
+    .contenu-choix,
+    .contenu-sport,
+    .contenu-objectif {
+        max-width: 800px;
+    }
+
+    .contenu-profil {
+        max-width: 1000px;
+        padding-top: 44px;
+    }
+
+    .carte-profil h1 {
+        font-size: 20px;
+    }
+
+    .lien-deconnexion {
+        position: static;
+        margin: 80px auto 0;
+    }
+
+    .contenu-informations .formulaire,
+    .contenu-inscription .formulaire,
+    .contenu-objectif .formulaire,
+    .contenu-choix .formulaire {
+        max-width: 680px;
+    }
+
+    .contenu-liste .liste-choix,
+    .resume-sport {
+        max-width: 680px;
+    }
+
+    .liste-choix-complete {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .liste-choix-objectifs {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
     }
 }
