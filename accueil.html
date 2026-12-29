@@ -8,8 +8,12 @@
     <script src="script.js" defer></script>
 </head>
 <body>
+    <nav class="raccourcis-clavier" aria-label="Raccourcis clavier">
+        <a href="#navigation-principale">Aller au menu principal</a>
+        <a href="#contenu-principal">Aller au contenu principal</a>
+    </nav>
     <div class="ecran">
-        <main class="contenu contenu-connexion">
+        <main class="contenu contenu-connexion" id="contenu-principal" tabindex="-1">
             <h1>Se connecter</h1>
             <form class="formulaire" data-formulaire-connexion novalidate>
                 <div class="groupe-champ">
@@ -21,14 +25,14 @@
                     <label for="mot-de-passe">Mot de passe</label>
                     <div class="champ-avec-action">
                         <input class="champ" type="password" id="mot-de-passe" name="mot-de-passe" autocomplete="current-password" required>
-                        <button class="action-champ" type="button" data-afficher-mot-de-passe="mot-de-passe" aria-label="Afficher le mot de passe" aria-pressed="false">
+                        <button class="action-champ" type="button" data-afficher-mot-de-passe="mot-de-passe" aria-label="Afficher le mot de passe" aria-controls="mot-de-passe" aria-pressed="false">
                             <img src="images/eye-off.svg" alt="" width="22" height="22">
                         </button>
                     </div>
                     <span class="message-erreur" id="erreur-mot-de-passe" hidden>Votre saisie est incorrecte.</span>
                 </div>
                 <label class="case-a-cocher">
-                    <input type="checkbox" data-afficher-mot-de-passe="mot-de-passe">
+                    <input type="checkbox" data-afficher-mot-de-passe="mot-de-passe" aria-controls="mot-de-passe">
                     <span>Afficher le mot de passe</span>
                 </label>
                 <p class="message-information" data-resultat-connexion role="status" hidden>La connexion n’est pas encore disponible.</p>
@@ -38,8 +42,8 @@
                 </div>
             </form>
         </main>
-        <nav class="navigation-principale" aria-label="Navigation principale">
-            <a class="navigation-selectionnee" href="accueil.html"><img src="images/home.svg" alt=""><span>Accueil</span></a>
+        <nav class="navigation-principale" id="navigation-principale" aria-label="Navigation principale" tabindex="-1">
+            <a class="navigation-selectionnee" href="accueil.html" aria-current="page"><img src="images/home.svg" alt=""><span>Accueil</span></a>
             <a href="restrictions.html"><img src="images/restrictions.svg" alt=""><span>Restrictions</span></a>
             <a href="sport.html"><img src="images/sport.svg" alt=""><span>Sport</span></a>
             <a href="profil.html"><img src="images/user.svg" alt=""><span>Mon compte</span></a>

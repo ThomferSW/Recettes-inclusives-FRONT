@@ -8,8 +8,12 @@
     <script src="script.js" defer></script>
 </head>
 <body>
+    <nav class="raccourcis-clavier" aria-label="Raccourcis clavier">
+        <a href="#navigation-principale">Aller au menu principal</a>
+        <a href="#contenu-principal">Aller au contenu principal</a>
+    </nav>
     <div class="ecran">
-        <main class="contenu contenu-profil">
+        <main class="contenu contenu-profil" id="contenu-principal" tabindex="-1">
             <section class="carte-profil">
                 <div class="avatar" aria-hidden="true"><span></span></div>
                 <h1>Noa</h1>
@@ -23,11 +27,11 @@
             </div>
             <a class="lien-deconnexion" href="index.html"><span aria-hidden="true">⇥</span> Se déconnecter</a>
         </main>
-        <nav class="navigation-principale" aria-label="Navigation principale">
+        <nav class="navigation-principale" id="navigation-principale" aria-label="Navigation principale" tabindex="-1">
             <a href="accueil.html"><img src="images/home.svg" alt=""><span>Accueil</span></a>
             <a href="restrictions.html"><img src="images/restrictions.svg" alt=""><span>Restrictions</span></a>
             <a href="sport.html"><img src="images/sport.svg" alt=""><span>Sport</span></a>
-            <a class="navigation-selectionnee" href="profil.html"><img src="images/user.svg" alt=""><span>Mon compte</span></a>
+            <a class="navigation-selectionnee" href="profil.html" aria-current="page"><img src="images/user.svg" alt=""><span>Mon compte</span></a>
         </nav>
     </div>
 </body>

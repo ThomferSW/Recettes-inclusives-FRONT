@@ -8,8 +8,12 @@
     <script src="script.js" defer></script>
 </head>
 <body>
+    <nav class="raccourcis-clavier" aria-label="Raccourcis clavier">
+        <a href="#navigation-principale">Aller au menu principal</a>
+        <a href="#contenu-principal">Aller au contenu principal</a>
+    </nav>
     <div class="ecran">
-        <main class="contenu contenu-informations">
+        <main class="contenu contenu-informations" id="contenu-principal" tabindex="-1">
             <a class="bouton-retour" href="profil.html" aria-label="Retour au profil"><img src="images/retour.svg" alt=""></a>
             <h1>Vos informations</h1>
             <form class="formulaire formulaire-informations" action="profil.html" method="get">
@@ -21,11 +25,11 @@
                 <div class="actions-formulaire"><button class="bouton bouton-principal" type="submit">Enregistrer</button></div>
             </form>
         </main>
-        <nav class="navigation-principale" aria-label="Navigation principale">
+        <nav class="navigation-principale" id="navigation-principale" aria-label="Navigation principale" tabindex="-1">
             <a href="accueil.html"><img src="images/home.svg" alt=""><span>Accueil</span></a>
             <a href="restrictions.html"><img src="images/restrictions.svg" alt=""><span>Restrictions</span></a>
             <a href="sport.html"><img src="images/sport.svg" alt=""><span>Sport</span></a>
-            <a class="navigation-selectionnee" href="profil.html"><img src="images/user.svg" alt=""><span>Mon compte</span></a>
+            <a class="navigation-selectionnee" href="profil.html" aria-current="location"><img src="images/user.svg" alt=""><span>Mon compte</span></a>
         </nav>
     </div>
 </body>
