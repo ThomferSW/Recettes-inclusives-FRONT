@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vos informations | Recettes inclusives</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="ecran">
+        <main class="contenu contenu-informations">
+            <a class="bouton-retour" href="profil.html" aria-label="Retour au profil"><img src="images/retour.svg" alt=""></a>
+            <h1>Vos informations</h1>
+            <form class="formulaire formulaire-informations" action="profil.html" method="get">
+                <div class="groupe-champ"><label for="nom">Nom</label><div class="champ-avec-action"><input class="champ" id="nom" name="nom" value="sss" readonly><button class="action-champ action-edition" type="button" aria-label="Modifier le nom">✎</button></div></div>
+                <div class="groupe-champ"><label for="prenom">Prénom</label><div class="champ-avec-action"><input class="champ" id="prenom" name="prenom" value="Noa" readonly><button class="action-champ action-edition" type="button" aria-label="Modifier le prénom">✎</button></div></div>
+                <div class="groupe-champ"><label for="nom-utilisateur">Nom d'utilisateur</label><div class="champ-avec-action"><input class="champ" id="nom-utilisateur" name="nom-utilisateur" value="nonocht" readonly><button class="action-champ action-edition" type="button" aria-label="Modifier le nom d'utilisateur">✎</button></div></div>
+                <div class="groupe-champ"><label for="courriel">Adresse e-mail (format : nom@exemple.fr)</label><div class="champ-avec-action"><input class="champ" id="courriel" type="email" name="courriel" value="DDDDD@gmail.com" readonly><button class="action-champ action-edition" type="button" aria-label="Modifier l’adresse e-mail">✎</button></div></div>
+                <div class="groupe-champ"><label for="mot-de-passe">Mot de passe</label><div class="champ-avec-action"><input class="champ" id="mot-de-passe" type="password" name="mot-de-passe" value="motdepasse" readonly><button class="action-champ action-edition" type="button" aria-label="Modifier le mot de passe">✎</button></div></div>
+                <div class="actions-formulaire"><button class="bouton bouton-principal" type="submit">Enregistrer</button></div>
+            </form>
+        </main>
+        <nav class="navigation-bas" aria-label="Navigation principale">
+            <a href="accueil.html"><img src="images/home.svg" alt=""><span>Accueil</span></a>
+            <a href="restrictions.html"><img src="images/restrictions.svg" alt=""><span>Restrictions</span></a>
+            <a href="sport.html"><img src="images/sport.svg" alt=""><span>Sport</span></a>
+            <a class="navigation-selectionnee" href="profil.html"><img src="images/user.svg" alt=""><span>Mon compte</span></a>
+        </nav>
+    </div>
+</body>
+</html>

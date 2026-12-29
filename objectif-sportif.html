@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modifier l’objectif sportif | Recettes inclusives</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="ecran ecran-sans-navigation">
+        <main class="contenu contenu-objectif">
+            <a class="bouton-retour" href="sport.html" aria-label="Retour à l’objectif sportif"><img src="images/retour.svg" alt=""></a>
+            <h1>Votre objectif sportif</h1>
+            <form class="formulaire formulaire-objectif" data-formulaire-sport>
+                <fieldset class="liste-choix liste-choix-objectifs">
+                    <legend class="texte-cache">Sélectionner votre objectif</legend>
+                    <label class="option-choix"><input type="radio" name="objectif" value="Prise de masse"><span>Prise de masse</span></label>
+                    <label class="option-choix"><input type="radio" name="objectif" value="Perte de poids"><span>Perte de poids</span></label>
+                    <label class="option-choix"><input type="radio" name="objectif" value="Maintien"><span>Maintien</span></label>
+                </fieldset>
+                <div class="groupe-champ"><label for="calories">Calories maximum par repas (nombre, en kcal)</label><input class="champ" id="calories" name="calories" type="number" min="0" value="700"></div>
+                <div class="groupe-champ"><label for="proteines">Protéines minimum par portion (nombre, en g)</label><input class="champ" id="proteines" name="proteines" type="number" min="0"></div>
+                <div class="actions-formulaire actions-ancrees"><button class="bouton bouton-principal" type="submit">Valider</button></div>
+            </form>
+        </main>
+    </div>
+</body>
+</html>

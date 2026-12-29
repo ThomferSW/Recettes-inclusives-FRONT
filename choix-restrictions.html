@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choix des restrictions | Recettes inclusives</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="ecran ecran-sans-navigation">
+        <main class="contenu contenu-choix">
+            <a class="bouton-retour" href="restrictions.html" aria-label="Retour aux restrictions"><img src="images/retour.svg" alt=""></a>
+            <h1>Choix des restrictions</h1>
+            <form class="formulaire formulaire-choix" data-formulaire-restrictions>
+                <fieldset class="liste-choix liste-choix-complete">
+                    <legend class="texte-cache">Sélectionner vos restrictions alimentaires</legend>
+                    <label class="option-choix"><input type="checkbox" name="restrictions" value="Végan"><span>Végan</span></label>
+                    <label class="option-choix"><input type="checkbox" name="restrictions" value="Végétarien"><span>Végétarien</span></label>
+                    <label class="option-choix"><input type="checkbox" name="restrictions" value="Sans gluten"><span>Sans gluten</span></label>
+                    <label class="option-choix"><input type="checkbox" name="restrictions" value="Sans lactose"><span>Sans lactose</span></label>
+                    <label class="option-choix"><input type="checkbox" name="restrictions" value="Sans fruits à coque"><span>Sans fruits à coque</span></label>
+                    <label class="option-choix"><input type="checkbox" name="restrictions" value="Sans œuf"><span>Sans œuf</span></label>
+                </fieldset>
+                <div class="actions-formulaire actions-ancrees"><button class="bouton bouton-principal" type="submit">Valider</button></div>
+            </form>
+        </main>
+    </div>
+</body>
+</html>
