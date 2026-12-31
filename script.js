@@ -81,8 +81,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const choixRestrictions = document.querySelectorAll('input[name="restrictions"]');
     const cleRestrictions = "restrictions-recettes";
     const restrictionsEnregistrees = localStorage.getItem(cleRestrictions);
+    const filtreVisiteur = document.querySelector("[data-formulaire-filtre]");
+    const restrictionsParDefaut = filtreVisiteur ? [] : ["Végan", "Sans lactose"];
     const restrictionsActives = restrictionsEnregistrees === null
-        ? ["Végan", "Sans lactose"]
+        ? restrictionsParDefaut
         : restrictionsEnregistrees.split("|").filter(Boolean);
 
     choixRestrictions.forEach((caseRestriction) => {
@@ -105,13 +107,14 @@ document.addEventListener("DOMContentLoaded", () => {
             const selection = Array.from(formulaireRestrictions.querySelectorAll('input[name="restrictions"]:checked'))
                 .map((caseRestriction) => caseRestriction.value);
             localStorage.setItem(cleRestrictions, selection.join("|"));
-            window.location.href = "restrictions.html";
+            window.location.href = formulaireRestrictions.dataset.destination || "restrictions.html";
         });
     }
 
     const cleSport = "objectif-sportif-recettes";
     const objectifEnregistre = localStorage.getItem(cleSport) || "Prise de masse";
     const caloriesEnregistrees = localStorage.getItem("calories-recettes") || "700";
+    const proteinesEnregistrees = localStorage.getItem("proteines-recettes") || "";
     document.querySelectorAll("[data-objectif-affiche]").forEach((element) => {
         element.textContent = objectifEnregistre;
     });
@@ -127,6 +130,7 @@ document.addEventListener("DOMContentLoaded", () => {
             choixObjectif.checked = true;
         }
         formulaireSport.querySelector("#calories").value = caloriesEnregistrees;
+        formulaireSport.querySelector("#proteines").value = proteinesEnregistrees;
         formulaireSport.addEventListener("submit", (evenement) => {
             evenement.preventDefault();
             const selection = formulaireSport.querySelector('input[name="objectif"]:checked');
@@ -134,7 +138,23 @@ document.addEventListener("DOMContentLoaded", () => {
                 localStorage.setItem(cleSport, selection.value);
             }
             localStorage.setItem("calories-recettes", formulaireSport.querySelector("#calories").value);
-            window.location.href = "sport.html";
+            localStorage.setItem("proteines-recettes", formulaireSport.querySelector("#proteines").value);
+            window.location.href = "continuer-sport.html";
         });
+    }
+
+    const origineRecette = new URLSearchParams(window.location.search).get("origine");
+    if (document.querySelector("[data-retour-recettes]")) {
+        const origineSport = origineRecette === "sport";
+        const pageRecettes = origineSport ? "recettes-sport.html" : "recettes-restrictions.html";
+        document.querySelector("[data-retour-recettes]").href = pageRecettes;
+        const lienRestrictions = document.querySelector('.navigation-principale a[href="restrictions.html"]');
+        const lienSport = document.querySelector('.navigation-principale a[href="sport.html"]');
+        if (origineSport && lienRestrictions && lienSport) {
+            lienRestrictions.classList.remove("navigation-selectionnee");
+            lienRestrictions.removeAttribute("aria-current");
+            lienSport.classList.add("navigation-selectionnee");
+            lienSport.setAttribute("aria-current", "location");
+        }
     }
 });

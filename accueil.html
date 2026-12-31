@@ -3,46 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Se connecter | Recettes inclusives</title>
+    <meta name="theme-color" content="#ffffff">
+    <title>Accueil | Recettes inclusives</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
-<body>
+<body class="page-accueil">
     <nav class="raccourcis-clavier" aria-label="Raccourcis clavier">
         <a href="#navigation-principale">Aller au menu principal</a>
         <a href="#contenu-principal">Aller au contenu principal</a>
     </nav>
-    <div class="ecran">
-        <main class="contenu contenu-connexion" id="contenu-principal" tabindex="-1">
-            <h1>Se connecter</h1>
-            <form class="formulaire" data-formulaire-connexion novalidate>
-                <div class="groupe-champ">
-                    <label for="courriel">Adresse e-mail (format : nom@exemple.fr)</label>
-                    <input class="champ" type="email" id="courriel" name="courriel" autocomplete="email" required>
-                    <span class="message-erreur" id="erreur-courriel" hidden>Votre saisie est incorrecte.</span>
+    <div class="ecran ecran-accueil">
+        <main class="contenu contenu-accueil" id="contenu-principal" tabindex="-1">
+            <h1>Bienvenue Noa&nbsp;!</h1>
+            <section aria-labelledby="titre-recettes">
+                <h2 id="titre-recettes">Recommandé pour vous</h2>
+                <div class="liste-recettes">
+                    <article class="carte-recette">
+                        <img class="illustration-recette" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=500&amp;h=320&amp;q=80" alt="Bol de légumes et de riz" loading="lazy" decoding="async">
+                        <div class="contenu-carte">
+                            <h3>Recette spicy</h3>
+                            <p>Glucides: 5mg</p>
+                        </div>
+                    </article>
+                    <article class="carte-recette">
+                        <img class="illustration-recette" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=500&amp;h=320&amp;q=80" alt="Bol de légumes et de riz" loading="lazy" decoding="async">
+                        <div class="contenu-carte">
+                            <h3>Recette spicy</h3>
+                            <p>Glucides: 5mg</p>
+                        </div>
+                    </article>
+                    <article class="carte-recette">
+                        <img class="illustration-recette" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=500&amp;h=320&amp;q=80" alt="Bol de légumes et de riz" loading="lazy" decoding="async">
+                        <div class="contenu-carte">
+                            <h3>Recette spicy</h3>
+                            <p>Glucides: 5mg</p>
+                        </div>
+                    </article>
+                    <article class="carte-recette">
+                        <img class="illustration-recette" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=500&amp;h=320&amp;q=80" alt="Bol de légumes et de riz" loading="lazy" decoding="async">
+                        <div class="contenu-carte">
+                            <h3>Recette spicy</h3>
+                            <p>Glucides: 5mg</p>
+                        </div>
+                    </article>
+                    <article class="carte-recette">
+                        <img class="illustration-recette" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=500&amp;h=320&amp;q=80" alt="Bol de légumes et de riz" loading="lazy" decoding="async">
+                        <div class="contenu-carte">
+                            <h3>[Titre de la recette]</h3>
+                            <p>[glucides]</p>
+                        </div>
+                    </article>
+                    <article class="carte-recette">
+                        <img class="illustration-recette" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=500&amp;h=320&amp;q=80" alt="Bol de légumes et de riz" loading="lazy" decoding="async">
+                        <div class="contenu-carte">
+                            <h3>[Titre de la recette]</h3>
+                            <p>[glucides]</p>
+                        </div>
+                    </article>
                 </div>
-                <div class="groupe-champ">
-                    <label for="mot-de-passe">Mot de passe</label>
-                    <div class="champ-avec-action">
-                        <input class="champ" type="password" id="mot-de-passe" name="mot-de-passe" autocomplete="current-password" required>
-                        <button class="action-champ" type="button" data-afficher-mot-de-passe="mot-de-passe" aria-label="Afficher le mot de passe" aria-controls="mot-de-passe" aria-pressed="false">
-                            <img src="images/eye-off.svg" alt="" width="22" height="22">
-                        </button>
-                    </div>
-                    <span class="message-erreur" id="erreur-mot-de-passe" hidden>Votre saisie est incorrecte.</span>
-                </div>
-                <label class="case-a-cocher">
-                    <input type="checkbox" data-afficher-mot-de-passe="mot-de-passe" aria-controls="mot-de-passe">
-                    <span>Afficher le mot de passe</span>
-                </label>
-                <p class="message-information" data-resultat-connexion role="status" hidden>La connexion n’est pas encore disponible.</p>
-                <div class="actions-formulaire actions-ancrees">
-                    <button class="bouton bouton-principal" type="submit">Se connecter</button>
-                    <a class="bouton bouton-secondaire" href="inscription.html">Créer un compte</a>
-                </div>
-            </form>
+            </section>
         </main>
-        <nav class="navigation-principale" id="navigation-principale" aria-label="Navigation principale" tabindex="-1">
+        <nav class="navigation-principale navigation-accueil" id="navigation-principale" aria-label="Navigation principale" tabindex="-1">
             <a class="navigation-selectionnee" href="accueil.html" aria-current="page"><img src="images/home.svg" alt=""><span>Accueil</span></a>
             <a href="restrictions.html"><img src="images/restrictions.svg" alt=""><span>Restrictions</span></a>
             <a href="sport.html"><img src="images/sport.svg" alt=""><span>Sport</span></a>

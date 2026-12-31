@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choix des restrictions | Recettes inclusives</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="page-filtre page-filtre-continue">
+    <nav class="raccourcis-clavier" aria-label="Raccourcis clavier">
+        <a href="#navigation-principale">Aller au menu principal</a>
+        <a href="#contenu-principal">Aller au contenu principal</a>
+    </nav>
+    <div class="ecran">
+        <main class="contenu contenu-choix contenu-filtre" id="contenu-principal" tabindex="-1">
+            <h1>Choix des restrictions</h1>
+            <form class="formulaire formulaire-choix" data-formulaire-restrictions data-formulaire-filtre data-destination="recettes-sport.html">
+                <fieldset class="liste-choix liste-choix-complete">
+                    <legend class="texte-cache">Sélectionner vos restrictions alimentaires</legend>
+                    <label class="option-choix"><input type="checkbox" name="restrictions" value="Végan"><span>Végan</span></label>
+                    <label class="option-choix"><input type="checkbox" name="restrictions" value="Végétarien"><span>Végétarien</span></label>
+                    <label class="option-choix"><input type="checkbox" name="restrictions" value="Sans gluten"><span>Sans gluten</span></label>
+                    <label class="option-choix"><input type="checkbox" name="restrictions" value="Sans lactose"><span>Sans lactose</span></label>
+                    <label class="option-choix"><input type="checkbox" name="restrictions" value="Sans fruits à coque"><span>Sans fruits à coque</span></label>
+                    <label class="option-choix"><input type="checkbox" name="restrictions" value="Sans œuf"><span>Sans œuf</span></label>
+                </fieldset>
+                <div class="actions-formulaire actions-ancrees">
+                    <button class="bouton bouton-principal" type="submit">Continuer</button>
+                    <a class="bouton bouton-secondaire" href="recettes-sport.html">Passer</a>
+                </div>
+            </form>
+        </main>
+        <nav class="navigation-principale" id="navigation-principale" aria-label="Navigation principale" tabindex="-1">
+            <a href="accueil.html"><img src="images/home.svg" alt=""><span>Accueil</span></a>
+            <a class="navigation-selectionnee" href="restrictions.html" aria-current="location"><img src="images/restrictions.svg" alt=""><span>Restrictions</span></a>
+            <a href="sport.html"><img src="images/sport.svg" alt=""><span>Sport</span></a>
+            <a href="profil.html"><img src="images/user.svg" alt=""><span>Mon compte</span></a>
+        </nav>
+    </div>
+</body>
+</html>

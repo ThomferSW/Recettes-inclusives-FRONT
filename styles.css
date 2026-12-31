@@ -252,8 +252,8 @@ input {
     align-items: center;
     justify-content: space-around;
     width: min(100%, 420px);
-    height: 61px;
-    padding: 4px 8px 3px;
+    height: clamp(34px, 17vw, 44px);
+    padding: 2px 6px;
     transform: translateX(-50%);
     background: var(--creme);
 }
@@ -264,16 +264,16 @@ input {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 3px;
+    gap: 1px;
     min-width: 0;
     color: var(--corail);
-    font-size: 10px;
+    font-size: clamp(6px, 3.2vw, 8px);
     text-decoration: none;
 }
 
 .navigation-principale img {
-    width: 17px;
-    height: 17px;
+    width: clamp(11px, 5.5vw, 14px);
+    height: clamp(11px, 5.5vw, 14px);
 }
 
 .navigation-principale .navigation-selectionnee {
@@ -284,8 +284,8 @@ input {
     position: absolute;
     top: -2px;
     left: 50%;
-    width: 36px;
-    height: 20px;
+    width: clamp(27px, 14vw, 36px);
+    height: clamp(15px, 8vw, 20px);
     transform: translateX(-50%);
     border-radius: 12px;
     background: var(--corail);
@@ -584,42 +584,45 @@ input {
 }
 
 .contenu-accueil h1 {
-    margin-bottom: 0;
+    margin: 31px 0 24px;
+    font-size: 16px;
 }
 
 .contenu-accueil h2 {
-    margin-top: 24px;
+    margin: 0 0 12px;
+    font-size: 12px;
+}
+
+.page-accueil {
+    min-width: 254px;
+}
+
+.contenu-accueil section {
+    margin-inline: 10px;
 }
 
 .liste-recettes {
     display: grid;
-    gap: 16px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 8px;
 }
 
 .carte-recette {
     overflow: hidden;
-    border-radius: 5px;
-    background: #fff6e4;
+    background: #ededed;
+    box-shadow: 0 4px 10px rgb(0 0 0 / 15%);
 }
 
 .illustration-recette {
-    display: grid;
-    min-height: 142px;
-    place-items: center;
-    background: #e9c2a8;
-    font-size: 58px;
-}
-
-.illustration-deux {
-    background: #d8dfc7;
-}
-
-.illustration-trois {
-    background: #f3d9b2;
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.6;
+    object-fit: cover;
 }
 
 .contenu-carte {
-    padding: 11px 13px 13px;
+    min-height: 47px;
+    padding: 6px 7px 7px;
 }
 
 .contenu-carte h3,
@@ -628,13 +631,293 @@ input {
 }
 
 .contenu-carte h3 {
-    font-size: 14px;
+    overflow: hidden;
+    font-size: 9px;
+    line-height: 1.2;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.contenu-carte h2 {
+    overflow: hidden;
+    margin: 0;
+    font-size: 9px;
+    line-height: 1.2;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .contenu-carte p {
-    margin-top: 4px;
+    margin-top: 2px;
     color: #555;
-    font-size: 11px;
+    font-size: 8px;
+    line-height: 1.2;
+}
+
+.contenu-accueil {
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.ecran-accueil {
+    width: min(100%, 254px);
+}
+
+.navigation-accueil {
+    height: 44px;
+}
+
+.navigation-accueil a {
+    gap: 2px;
+    font-size: 8px;
+}
+
+.navigation-accueil img {
+    width: 14px;
+    height: 14px;
+}
+
+.page-sans-navigation .navigation-principale {
+    display: none;
+}
+
+.page-sans-navigation .contenu {
+    padding-bottom: 4px;
+}
+
+.page-sans-navigation .actions-ancrees {
+    bottom: 16px;
+    width: min(calc(100% - 32px), 380px);
+}
+
+.page-restrictions .liste-choix-courte {
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.page-restrictions .liste-choix-courte li {
+    min-height: 31px;
+    border-width: 1px;
+}
+
+.page-choix .contenu {
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.page-choix .bouton-retour {
+    margin-top: 28px;
+}
+
+.page-choix .bouton-retour + h1 {
+    margin: 17px 0 8px;
+    font-size: 14px;
+}
+
+.page-choix .liste-choix-complete {
+    gap: 12px;
+}
+
+.page-choix .option-choix {
+    min-height: 27px;
+    border-width: 1px;
+}
+
+.page-choix .actions-ancrees,
+.page-objectif .actions-ancrees {
+    flex-direction: column;
+}
+
+.page-choix .actions-ancrees .bouton,
+.page-restrictions .actions-ancrees .bouton,
+.page-sport .actions-ancrees .bouton {
+    min-height: 32px;
+    padding: 7px 10px;
+}
+
+.page-filtre .contenu {
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.page-filtre .contenu h1 {
+    margin: 32px 0 20px;
+    font-size: 14px;
+}
+
+.page-filtre .liste-choix-complete {
+    gap: 15px;
+}
+
+.page-filtre .option-choix {
+    min-height: 31px;
+    border-width: 1px;
+}
+
+.page-filtre .actions-ancrees {
+    position: static;
+    width: 100%;
+    margin: 9px 0 0;
+    transform: none;
+}
+
+.page-filtre-continue .liste-choix-complete {
+    gap: 8px;
+}
+
+.page-filtre-continue .option-choix {
+    min-height: 25px;
+}
+
+.page-filtre-continue .actions-ancrees {
+    margin-top: 20px;
+}
+
+.page-filtre .actions-ancrees .bouton {
+    min-height: 32px;
+    padding: 7px 10px;
+}
+
+.contenu-recettes {
+    padding: 8px 12px 72px;
+}
+
+.bandeau-choix {
+    display: flex;
+    align-items: center;
+    min-height: 38px;
+    margin-bottom: 8px;
+    padding: 8px;
+    border-radius: 2px;
+    color: #fff;
+    background: #d66957;
+    font-size: 9px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.bouton-modifier-choix {
+    min-height: 32px;
+    margin-bottom: 9px;
+    padding: 6px 10px;
+    border-width: 1px;
+    font-size: 9px;
+}
+
+.contenu-recettes .liste-recettes {
+    gap: 10px 8px;
+}
+
+.contenu-recettes .carte-recette {
+    border-radius: 3px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.contenu-recettes .contenu-carte {
+    min-height: 42px;
+    padding: 5px 6px 6px;
+}
+
+.contenu-recettes .contenu-carte p {
+    font-size: 7px;
+}
+
+.contenu-recette {
+    padding: 8px 12px 72px;
+}
+
+.photo-recette-detail {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.45;
+    object-fit: cover;
+}
+
+.contenu-recette > h1 {
+    margin: 8px 0 10px;
+    font-size: 14px;
+}
+
+.encadre-recette {
+    margin-bottom: 8px;
+    padding: 6px 7px;
+    border: 1px solid #857d70;
+    border-radius: 3px;
+    background: var(--creme);
+    color: var(--corail);
+    font-size: 8px;
+    line-height: 1.3;
+}
+
+.encadre-recette h2 {
+    margin: 0 0 4px;
+    color: var(--corail);
+    font-size: 9px;
+}
+
+.encadre-recette h2:not(:first-child) {
+    margin-top: 6px;
+}
+
+.encadre-recette p,
+.encadre-recette ul,
+.encadre-recette ol {
+    margin: 0;
+    padding-left: 12px;
+}
+
+.encadre-recette p {
+    padding-left: 0;
+}
+
+.lien-retour-recettes {
+    display: inline-block;
+    margin-top: 6px;
+    color: var(--corail);
+    font-size: 9px;
+}
+
+.contenu-recette .lien-retour-recettes {
+    margin-bottom: 8px;
+}
+
+.page-objectif .liste-choix-objectifs {
+    gap: 12px;
+}
+
+.page-objectif .bouton-retour + h1 {
+    margin: 17px 0 8px;
+    font-size: 14px;
+}
+
+.page-objectif .liste-choix-objectifs .option-choix {
+    min-height: 29px;
+    border-width: 1px;
+}
+
+.page-objectif .champ {
+    height: 36px;
+}
+
+.page-objectif .formulaire {
+    gap: 12px;
+}
+
+.page-objectif .groupe-champ {
+    gap: 4px;
+}
+
+.page-objectif .actions-ancrees .bouton {
+    min-height: 32px;
+    padding: 7px 10px;
+}
+
+.page-objectif .actions-ancrees {
+    position: static;
+    width: 100%;
+    margin: 20px 0 0;
+    transform: none;
 }
 
 @media (max-height: 650px) {
@@ -655,6 +938,10 @@ input {
     .ecran {
         width: 100%;
         padding-top: 72px;
+    }
+
+    .ecran-accueil {
+        width: 100%;
     }
 
     .contenu {
@@ -779,5 +1066,55 @@ input {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 16px;
+    }
+
+    .contenu-accueil {
+        max-width: 760px;
+        padding: 44px 48px 80px;
+    }
+
+    .contenu-accueil h1 {
+        margin: 18px 0 32px;
+        font-size: 24px;
+    }
+
+    .contenu-accueil h2 {
+        margin-bottom: 16px;
+        font-size: 18px;
+    }
+
+    .contenu-accueil section {
+        margin-inline: 0;
+    }
+
+    .liste-recettes {
+        gap: 16px;
+    }
+
+    .contenu-carte {
+        min-height: 60px;
+        padding: 9px 11px;
+    }
+
+    .contenu-carte h3 {
+        font-size: 14px;
+    }
+
+    .contenu-carte p {
+        font-size: 11px;
+    }
+
+    .navigation-accueil {
+        height: 72px;
+    }
+
+    .navigation-accueil a {
+        gap: 9px;
+        font-size: 14px;
+    }
+
+    .navigation-accueil img {
+        width: 20px;
+        height: 20px;
     }
 }

@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
-<body>
+<body class="page-sans-navigation page-choix">
     <nav class="raccourcis-clavier" aria-label="Raccourcis clavier">
         <a href="#navigation-principale">Aller au menu principal</a>
         <a href="#contenu-principal">Aller au contenu principal</a>
@@ -16,7 +16,7 @@
         <main class="contenu contenu-choix" id="contenu-principal" tabindex="-1">
             <a class="bouton-retour" href="restrictions.html" aria-label="Retour aux restrictions"><img src="images/retour.svg" alt=""></a>
             <h1>Choix des restrictions</h1>
-            <form class="formulaire formulaire-choix" data-formulaire-restrictions>
+            <form class="formulaire formulaire-choix" data-formulaire-restrictions data-destination="recettes-restrictions.html">
                 <fieldset class="liste-choix liste-choix-complete">
                     <legend class="texte-cache">Sélectionner vos restrictions alimentaires</legend>
                     <label class="option-choix"><input type="checkbox" name="restrictions" value="Végan"><span>Végan</span></label>

@@ -9,20 +9,27 @@ Le projet ne nécessite aucune dépendance ni compilation.
 - Ouvrir `index.html` dans un navigateur.
 - Ou lancer un serveur local depuis le dossier du projet, par exemple avec `python -m http.server 8000`, puis ouvrir <http://localhost:8000>.
 
-`index.html` et `accueil.html` affichent la page de connexion.
+`index.html` affiche la page de connexion. `accueil.html` affiche les recettes recommandées.
 
 ## Pages
 
 | Fichier | Contenu |
 | --- | --- |
-| `index.html`, `accueil.html` | Connexion et validation des champs |
+| `index.html` | Connexion et validation des champs |
+| `accueil.html` | Accueil et recettes recommandées |
 | `inscription.html` | Création de compte |
 | `profil.html` | Profil et préférences |
 | `informations.html` | Informations du profil |
 | `restrictions.html` | Restrictions enregistrées |
 | `choix-restrictions.html` | Sélection des restrictions |
+| `filtre-restrictions.html` | Filtre avant affichage des recettes |
+| `continuer-restrictions.html` | Restrictions dans le parcours de recommandations |
+| `recettes-restrictions.html` | Recettes suggérées selon les restrictions |
+| `recette.html` | Détail d’une recette |
 | `sport.html` | Résumé de l’objectif sportif |
 | `objectif-sportif.html` | Modification de l’objectif et des seuils |
+| `continuer-sport.html` | Confirmation de l’objectif avant les recettes |
+| `recettes-sport.html` | Recettes adaptées à l’objectif sportif |
 
 ## Interface et interactions
 

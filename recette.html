@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recette spicy | Recettes inclusives</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <nav class="raccourcis-clavier" aria-label="Raccourcis clavier">
+        <a href="#navigation-principale">Aller au menu principal</a>
+        <a href="#contenu-principal">Aller au contenu principal</a>
+    </nav>
+    <div class="ecran">
+        <main class="contenu contenu-recette" id="contenu-principal" tabindex="-1">
+            <img class="photo-recette-detail" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=700&amp;h=500&amp;q=85" alt="Bol de légumes et de riz">
+            <h1>Recette spicy</h1>
+            <section class="encadre-recette" aria-labelledby="titre-informations-recette">
+                <h2 id="titre-informations-recette">Informations liées aux restrictions</h2>
+                <p>[Disclaimer, allergènes, apports]</p>
+            </section>
+            <section class="encadre-recette" aria-labelledby="titre-ingredients">
+                <h2 id="titre-ingredients">Ingrédients</h2>
+                <ul>
+                    <li>[Ingrédient 1]</li>
+                    <li>[Ingrédient 2]</li>
+                    <li>[Ingrédient 3]</li>
+                </ul>
+                <h2>Étapes</h2>
+                <ol>
+                    <li>[Étape 1]</li>
+                    <li>[Étape 2]</li>
+                    <li>[Étape 3]</li>
+                </ol>
+            </section>
+            <a class="lien-retour-recettes" data-retour-recettes href="recettes-restrictions.html">Retour aux recettes</a>
+        </main>
+        <nav class="navigation-principale" id="navigation-principale" aria-label="Navigation principale" tabindex="-1">
+            <a href="accueil.html"><img src="images/home.svg" alt=""><span>Accueil</span></a>
+            <a class="navigation-selectionnee" href="restrictions.html" aria-current="location"><img src="images/restrictions.svg" alt=""><span>Restrictions</span></a>
+            <a href="sport.html"><img src="images/sport.svg" alt=""><span>Sport</span></a>
+            <a href="profil.html"><img src="images/user.svg" alt=""><span>Mon compte</span></a>
+        </nav>
+    </div>
+</body>
+</html>
